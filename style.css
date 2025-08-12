@@ -1,0 +1,153 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url('flag.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Your original Header styles */
+.Header {
+    background-color: white;
+    color: orange;
+    font-family: "GT Walsheim", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    padding: 10px 20px;
+    border-bottom: 2px solid black;
+    box-sizing: border-box;
+}
+
+.Header img {
+    height: 80px;
+    width: auto;
+}
+
+.Header h2 {
+    margin-right: auto;
+    margin-left: 10px;
+    color: #333;
+}
+
+.welcome h2{
+    text-align: center;
+    justify-content: center;
+    margin-right: 170px;
+    color: blue;
+}
+
+/* Your original Navbar styles */
+.Navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-size: 18px;
+}
+
+.Navbar li {
+    float: left;
+    margin-left: 25px;
+}
+
+.Navbar li a {
+    display: block;
+    color: green;
+    padding: 10px 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.Navbar li a:hover {
+    color: white;
+    background-color: rgb(188, 11, 11);
+    border-radius: 5px;
+}
+
+
+.main-container {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px 0px 60px;
+}
+
+.login-section {
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    margin-right: 40px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid black;
+}
+
+.login-card {
+    text-align: center;
+    background-color: #f7f9f9;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    width: 300px;
+}
+
+.login-card h2 {
+    color: #3f7e5b;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #666;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+
+.submit-btn {
+    background-color: #ffc107;
+    color: #333;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #e0a800;
+}
+
+
+.Honor{
+    border: 2px solid black;
+}
